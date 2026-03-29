@@ -1,0 +1,264 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 185px;
+    align-items: center;
+}
+.Designzcy-ul{
+    display: flex;
+    gap: 60px;
+}
+.Designzcy-ul a{
+    color: #3D3D3F;
+    font-size: 14px;
+}
+#Designzcy-a{
+    color: #F35F2F;
+}
+header button{
+    width: 120px;
+    height: 42px;
+    border-radius: 5px;
+    background-color: #f3602fc3;
+    color: white;
+    border: none;
+}
+
+
+main{
+    display: flex;
+    justify-content: space-between;
+    padding: 135px 145px;
+    align-items: center;
+
+}
+.container h1{
+    font-size: 72px;
+    color: #3D3D3F;
+}
+
+.container p{
+    font-size: 20px;
+    color: #3D3D3F;
+    padding-top: 42px;
+}
+.container button{
+    width: 220px;
+    height: 55px;
+    border-radius: 5px;
+    background-color: #f3602fc3;
+    color: white;
+    border: none;
+    margin-top: 40px;
+}
+main img{
+    width: 600px;
+    height: 450px;
+}
+
+
+
+.sevice-section{
+    text-align: center;
+    margin-top: 50px;
+}
+.sevice-section h1{
+    font-size: 40px;
+    color: #3D3D3F;
+}
+.service-ul{
+    display: flex;
+    margin-top: 52px;
+    justify-content: space-evenly;
+    width: 1170px;
+    height: 315px;
+    margin-left: 170px;
+    border: 2px solid  #EBEBEBCC;
+    border-radius: 17px;
+    padding: 50px 50px 30px 50px;
+
+}
+.service-li{
+    list-style: none;
+
+}
+.service-img{
+    width: 100px;
+    height: 90px;
+}
+.service-li h2{
+    font-size: 36px;
+    color: #3D3D3F;
+}
+.service-li span{
+    font-size: 24px;
+    color: #3D3D3F;
+}
+
+.section-project{
+    text-align: center;
+    padding-bottom: 100px;
+}
+
+.section-project h1{
+    margin-top: 100px;
+    font-size: 44px;
+    color: #3D3D3F;
+}
+
+
+section-project{
+    text-align: center;
+    padding-bottom: 100px;
+}
+
+.section-project h1{
+    margin-top: 100px;
+    font-size: 44px;
+    color: #3D3D3F;
+}
+
+.project-ul{
+    display: flex;
+    margin: 50px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    
+    
+}
+.project-img{
+    width: 392px;
+    height: 296px;
+    border-radius: 8px;
+}
+.project-li{
+    list-style: none;
+    border: 3px solid rgba(191, 178, 155, 0.459);
+    padding: 20px 15px 40px 15px;
+    border-radius: 12px;
+}
+.project-li p{
+    font-size: 20px;
+    color: #3D3D3F;
+    padding-top: 20px;
+}
+
+.contenir{
+    display: flex;
+    justify-content:center;
+    gap: 36px;
+    margin-top: 30px;
+}
+.project-li button{
+    background-color: #F35F2F;
+    color: white;
+    width: 245px;
+    height: 55px;
+    font-size: 22px;
+    border-radius: 5px;
+    border: none;
+}
+
+.section-meet{
+    text-align: center;
+}
+
+.section-meet h1{
+    font-size: 40px;
+    color: #3D3D3F;
+}
+
+.meet-ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 45px 135px;
+  
+}
+.meet-img{
+    width: 242px;
+    height: 300px;
+}
+
+.meet-li h2{
+    font-size: 18px;
+    color: #3D3D3F;
+}
+.meet-li p{
+    font-size: 18px;
+    color: #3D3D3F;
+    padding-top: 3px;
+}
+
+.meet-img2{
+    padding-top: 18px;
+}
+.meet-li{
+    border: 1px solid #3d3d3f23;
+    border-radius: 6px;
+}
+
+.Contact-h2{
+    font-size: 40px;
+    color: #3D3D3F;
+    text-align: center;
+    
+}
+.section-contact{
+    padding-top: 110px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 33px;  
+    padding-top: 60px;
+} 
+
+.section-contact h1{
+    font-size: 18px;
+    color: #3D3D3F;
+    padding-top: 23px;
+}
+.section-contact input{
+    width: 344px;
+    height: 53px;
+    border-radius: 5px;
+    border: 1px solid #3d3d3f21;
+    margin-top: 10px;
+
+}
+
+
+.lop{
+    display: flex;
+    justify-content: center;
+}
+.lop input{
+    width: 720px;
+    height: 192px;
+    border-radius: 5px;
+    border: 1px solid #3d3d3f21;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+.Contact-h1{
+    display: flex;
+    padding-left: 400px;
+    color: #3D3D3F;
+    padding-top: 23px;
+}
+
+
+
